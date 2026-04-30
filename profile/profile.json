@@ -1,0 +1,237 @@
+{
+  "personal": {
+    "name": "Ndeh Awasum",
+    "email": "awasumndeh@gmail.com",
+    "phone": "763-501-7463",
+    "location": "Minneapolis, MN",
+    "linkedin": "linkedin.com/in/ndeh-awasum",
+    "github": "github.com/ndehawasum",
+    "work_authorization": "U.S. work authorized, available immediately"
+  },
+  "education": [
+    {
+      "school": "University of St. Thomas",
+      "degrees": [
+        "Bachelor of Science in Data Science",
+        "Bachelor of Science in Operations & Supply Chain Management"
+      ],
+      "graduation": "May 2025",
+      "gpa": "3.5"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Value-Stream Supervisor Intern",
+      "company": "Renewal by Andersen",
+      "location": "Cottage Grove, MN",
+      "dates": "May 2022 – August 2022",
+      "relevance": ["operations", "data", "finance", "supply_chain"],
+      "bullets": [
+        "Implemented 10+ process improvements, leading to a 15% increase in operational efficiency.",
+        "Analyzed and enhanced existing processes, resulting in a 10% reduction in production time and costs.",
+        "Conducted daily meetings with 25+ associates to review work center performance, strategic initiatives, policy changes, safety, and quality — improving team performance metrics by 20%.",
+        "Monitored and maintained product quality levels, achieving a 99% compliance rate with standard work procedures and collected data.",
+        "Identified gaps in existing workflows and implemented solutions that enhanced overall operational effectiveness.",
+        "Supported and fostered an environment of continuous improvement aligned with Lean principles."
+      ]
+    },
+    {
+      "title": "Senior Tech Desk Technician",
+      "company": "ITS Tech Desk — University of St. Thomas",
+      "location": "Saint Paul, MN",
+      "dates": "November 2021 – May 2024",
+      "relevance": ["data", "operations", "general"],
+      "bullets": [
+        "Assisted over 200 individuals monthly with MFA, password resets, and account recovery, achieving a 95% satisfaction rate.",
+        "Consulted and referenced databases to verify the identity of 150+ clients per month, ensuring compliance with security protocols.",
+        "Resolved 300+ technology tickets per quarter in collaboration with a team, maintaining a 98% resolution rate.",
+        "Successfully reimaged and replaced 50+ leased computers quarterly, ensuring zero data loss for clients."
+      ]
+    },
+    {
+      "title": "Delivery Driver",
+      "company": "Amazon Flex",
+      "location": "Minneapolis, MN",
+      "dates": "June 2024 – Present",
+      "relevance": ["operations", "supply_chain"],
+      "include_when": "relevant to logistics, operations, or supply chain roles only",
+      "bullets": [
+        "Delivered over 4,000 packages promptly and accurately across assigned routes, ensuring timely service and customer satisfaction.",
+        "Optimized delivery schedules using the Amazon Flex app to reduce travel time and consistently meet daily targets.",
+        "Maintained real-time communication with dispatch and customers to address issues and provide delivery updates."
+      ]
+    },
+    {
+      "title": "Caregiver / Support Staff",
+      "company": "Delight Group Homes",
+      "location": "Brooklyn Park, MN",
+      "dates": "September 2024 – Present",
+      "relevance": ["general"],
+      "include_when": "omit unless padding is needed — not relevant to target roles",
+      "bullets": [
+        "Provided direct care to individuals with developmental disabilities, maintaining accurate records of care activities and progress reports.",
+        "Developed personalized care plans and collaborated with healthcare professionals to support residents' developmental goals.",
+        "Maintained compliance with regulatory standards through meticulous documentation and reporting."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Senior Capstone — Role of Dopamine and Jealousy in Zebra Finches",
+      "skills_used": ["R", "RStudio", "SEM", "EFA", "CFA", "data visualization"],
+      "bullets": [
+        "Applied Structural Equation Modeling (SEM) and Confirmatory Factor Analysis in RStudio to explore behavioral patterns in paired birds.",
+        "Overcame small sample size limitations through model refinement, achieving improved fit and statistically valid results.",
+        "Created publication-quality data visualizations in R to communicate findings clearly."
+      ]
+    },
+    {
+      "name": "Basketball Prediction Dashboard",
+      "skills_used": ["predictive modeling", "dashboards", "historical data"],
+      "bullets": [
+        "Designed and deployed a real-time dashboard predicting St. Thomas game outcomes using historical data and predictive scoring models."
+      ]
+    },
+    {
+      "name": "Police Budgets & Brutality Outcomes",
+      "skills_used": ["R", "Tableau", "regression", "policy analysis"],
+      "bullets": [
+        "Built predictive regression models in RStudio to analyze correlations between police budgets, city size, and brutality outcomes.",
+        "Visualized findings in Tableau and RStudio; presented insights that informed public policy discussions."
+      ]
+    },
+    {
+      "name": "Microbialite Database Management",
+      "skills_used": ["SQL", "database design", "UI development"],
+      "bullets": [
+        "Designed, queried, and implemented a relational database for microbialite data and built a user interface to simplify navigation."
+      ]
+    },
+    {
+      "name": "House Price Dynamics & Millennial Strategies",
+      "skills_used": ["R", "Excel", "pivot tables", "data visualization"],
+      "bullets": [
+        "Analyzed housing price trends using RStudio and Excel; produced actionable insights on affordability factors affecting millennial buyers."
+      ]
+    },
+    {
+      "name": "Bechdel Test Predictive Model",
+      "skills_used": ["text analysis", "decision trees", "neural networks"],
+      "bullets": [
+        "Used text analysis, decision trees, and neural networks to identify variables predictive of Bechdel Test outcomes."
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "role": "President",
+      "organization": "African Nations Student Association (ANSA)",
+      "institution": "University of St. Thomas",
+      "dates": "September 2021 – May 2024",
+      "bullets": [
+        "Increased African and Black student involvement by 60% through cultural programming and outreach initiatives.",
+        "Raised over $4,500 for Twin Cities Catholic Charities through organized fundraising events.",
+        "Coordinated volunteering partnerships with multiple non-profits across the St. Paul area."
+      ]
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Python", "SQL", "R / RStudio", "Java",
+      "Tableau", "Power BI", "JMP PRO", "Minitab",
+      "Microsoft Excel", "Microsoft Access", "PowerPoint", "Word",
+      "Oracle", "BOBJ", "Kronos"
+    ],
+    "analytical": [
+      "Data Cleaning & Management", "Exploratory & Confirmatory Factor Analysis",
+      "Structural Equation Modeling", "Machine Learning", "Data Mining",
+      "Bayesian Statistics", "Time-Series Analysis", "Demand Forecasting",
+      "Forecast Bias Analysis", "Cost Modeling", "Simulation Modeling",
+      "KPI Tracking", "Root Cause Analysis", "Business Intelligence",
+      "Data Visualization", "Regression Analysis"
+    ],
+    "operations_supply_chain": [
+      "Supply Chain Planning & Management", "Capacity Planning",
+      "ERP / MRP Systems", "Warehouse Management", "Procurement Analysis",
+      "Inventory Management", "Logistics Coordination", "Vendor Management",
+      "Lean Management", "Six Sigma Principles", "Process Optimization",
+      "Process Mapping", "Operational Efficiency", "Safety Stock Adjustments"
+    ],
+    "soft": [
+      "Cross-functional collaboration", "Analytical thinking",
+      "Communication", "Problem-solving", "Continuous improvement mindset"
+    ],
+    "languages": [
+      "English — Full Professional Fluency",
+      "French — Full Professional Fluency"
+    ]
+  },
+  "target_roles": [
+    "Data Analyst", "Business Data Analyst",
+    "Operations Analyst", "Supply Chain Analyst",
+    "Finance Analyst", "Business Intelligence Analyst"
+  ],
+  "target_companies": [
+    "24 Seven Talent", "Accelirate Inc.", "ACV Auctions Inc", "Allina Health",
+    "Allstate / National General", "Ambient Consulting", "Anheuser-Busch US", "Apex Systems",
+    "BAE Systems", "Best Buy", "Bio-Techne", "Bimbo Bakeries USA", "Bloom Nutrition",
+    "Bluestone Search", "Boston Scientific", "Branch Basics", "C.H. Robinson",
+    "Camping World / FreedomRoads", "Cargill", "City of Minneapolis", "City of White Bear Lake",
+    "Compunnel Inc.", "Concord", "CURiO Brands", "Dahl Consulting", "Daikin Applied",
+    "Davis Immigration Lawyers", "Dexian", "Doherty | The Employment Experts", "Dominium",
+    "Ecumen", "Emerald Resource Group", "Empyrean", "Endeavor Air", "Engtal",
+    "Factory Motor Parts", "Foss Swim School", "Fractal", "GDKN", "Hollstadt Consulting",
+    "Holy Family Catholic High School", "Hospital Pathology Associates", "Howden Re",
+    "Hydrogen Group", "Insight Global", "Integration International Inc.", "Intellectt Inc",
+    "InVitro Cell Research", "IWCO", "James Search Group", "Jobot Consulting", "Jonus Group",
+    "Kelly", "KellyMitchell Group", "Kforce Inc", "KPMG US", "Lacek", "Lamex Foods",
+    "Mastech Digital", "McKinsey & Company", "Medica", "Medtronic", "Microsoft", "Mindlance",
+    "Mortenson", "Mystic Lake Casino", "Northrop Grumman", "nVent", "On-Demand Group",
+    "Optomi", "Ovative Group", "Pace Labs", "Parker Hannifin", "Petco", "Philips", "Polaris",
+    "Prime Therapeutics", "Randstad USA", "Regal Rexnord", "Rolls-Royce", "Russell Tobin",
+    "RVO Health", "SafeBasements", "Saturn Cloud", "Savills North America", "SR Soft LLC",
+    "Starkey", "Target", "The Judge Group", "U.S. Bank", "Volante of Hanover", "Waggle",
+    "World Bank Group", "Xcel Energy", "Zinpro Corporation", "Aston Carter",
+    "Doherty Employment", "Randstad", "APi Group"
+  ],
+  "tailoring_guide": {
+    "data_analyst": {
+      "lead_with": "Data Science degree, Python/SQL/R skills, and portfolio of real analytical projects",
+      "top_experience": ["Senior Capstone", "Basketball Prediction Dashboard", "Police Budgets project", "ITS Tech Desk (data/compliance angle)"],
+      "top_skills": ["Python", "SQL", "R", "Tableau", "Power BI", "Machine Learning", "Data Visualization", "KPI Tracking"],
+      "de_emphasize": ["supply chain ops", "Amazon Flex", "Delight Group Homes"]
+    },
+    "finance_analyst": {
+      "lead_with": "Cost modeling, KPI tracking, and process efficiency work at Renewal by Andersen",
+      "top_experience": ["Renewal by Andersen (cost/efficiency metrics)", "Cost Modeling skill", "House Price Dynamics project"],
+      "top_skills": ["Excel", "Cost Modeling", "Forecast Bias Analysis", "KPI Tracking", "SQL", "Power BI", "Root Cause Analysis"],
+      "de_emphasize": ["Amazon Flex", "Delight Group Homes", "campus jobs"]
+    },
+    "operations_analyst": {
+      "lead_with": "Dual degree in Data Science AND Operations & Supply Chain — rare combination",
+      "top_experience": ["Renewal by Andersen (all bullets)", "Amazon Flex (route optimization angle)", "ITS Tech Desk (process/resolution metrics)"],
+      "top_skills": ["Lean Management", "Process Optimization", "KPI Tracking", "Root Cause Analysis", "Six Sigma", "ERP/MRP", "Data Analysis"],
+      "de_emphasize": ["Delight Group Homes", "campus jobs"]
+    },
+    "supply_chain_analyst": {
+      "lead_with": "Operations & Supply Chain degree with hands-on process improvement experience",
+      "top_experience": ["Renewal by Andersen", "Amazon Flex (logistics/routing)", "supply chain coursework"],
+      "top_skills": ["Supply Chain Planning", "Inventory Management", "ERP/MRP", "Demand Forecasting", "Lean", "Oracle", "Kronos", "Capacity Planning"],
+      "de_emphasize": ["Delight Group Homes", "campus jobs", "pure data science projects"]
+    }
+  },
+  "self_identification": {
+    "race":                "Decline to self-identify",
+    "ethnicity":           "Decline to self-identify",
+    "gender":              "Decline to self-identify",
+    "pronouns":            "Decline to provide",
+    "disability":          "I don't have a disability",
+    "veteran":             "I am not a protected veteran",
+    "over_18":             "Yes",
+    "age_confirmation":    "Yes",
+    "sponsorship":         "No",
+    "require_sponsorship": "No",
+    "work_authorized":     "Yes"
+  },
+  "cover_letter_style": "Warm, values-driven, forward-looking. Confident but not arrogant. Sounds like a motivated, thoughtful recent graduate — not a corporate template. Highlight the intersection of data science and business/operations. Reference the specific company mission when possible. Avoid clichés. Under 400 words. Four paragraphs: hook + role interest, technical/experience fit, mission alignment, forward-looking close. Sign off: Kind Regards, Ndeh Awasum."
+}

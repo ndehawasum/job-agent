@@ -1,0 +1,54 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Database (contains personal application data)
+tracker/applications.db
+
+# LinkedIn session (contains auth cookies — never commit)
+profile/linkedin_session.json
+
+# Generated output (personal documents)
+output/cover_letters/
+output/resumes/
+
+# Logs
+logs/
+*.log
+
+# Daemon PID
+logs/daemon.pid
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# pytest cache
+.pytest_cache/
+.coverage
+
+# Old root-level files (superseded by package structure)
+cover_letter_generator.py
+tracker.py
